@@ -1,12 +1,16 @@
 # DIMA Network Gateway
 
-Central directory for the DIMA ecosystem, published at:
+Central directory for the DIMA ecosystem.
 
-https://clouts-dev.github.io/dima/
+- Intended gateway domain: https://network.dima.name.ng/
+- GitHub Pages fallback: https://clouts-dev.github.io/dima/
+
+## Main Academy
+
+DE' Immaculate Model Academy remains at https://dima.name.ng/.
 
 ## Product destinations
 
-- DE' Immaculate Model Academy — https://dima.name.ng/
 - CONCORD AI — https://concord.dima.name.ng/
 - DIMA RESEARCH — https://research.dima.name.ng/
 - DIMA TREES — https://trees.dima.name.ng/
@@ -21,6 +25,7 @@ https://clouts-dev.github.io/dima/
 
 Each application must be deployed and configured separately for its intended custom domain. Listing a destination here does not mean its DNS, custom domain, backend, authentication, payment processing or mail delivery is live.
 
-## GitHub Pages
+## Custom domain
 
-The repository is configured to publish from the `main` branch root. The site is served under the project path `/dima/`.
+The GitHub Pages custom-domain file is `CNAME` and contains `network.dima.name.ng`.
+DNS must point this hostname to the GitHub Pages site. DNS is managed outside this repository and must be configured at the authoritative DNS provider.
