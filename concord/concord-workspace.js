@@ -233,6 +233,6 @@ const baseRender=window.renderApp;if(typeof baseRender==="function"){window.rend
 const appRoot=$("#appPage");if(!appRoot?.querySelector(".app"))document.body.classList.remove("concord-app-active");
 if(localStorage.getItem("concord_workspace_sidebar")==="collapsed"&&!matchMedia("(max-width: 820px)").matches)document.body.classList.add("ca-sidebar-collapsed");
 if(localStorage.getItem("concord_workspace_sidebar")!=="collapsed")document.body.classList.remove("ca-sidebar-collapsed");
-const appearance=localStorage.getItem("concord_workspace_appearance")||"dark";applyAppearance(appearance);matchMedia("(prefers-color-scheme: light)").addEventListener?.("change",()=>{if(localStorage.getItem("concord_workspace_appearance")==="system")applyAppearance("system");});
+const appearance=localStorage.getItem("concord_workspace_appearance")||"light";applyAppearance(appearance);matchMedia("(prefers-color-scheme: light)").addEventListener?.("change",()=>{if(localStorage.getItem("concord_workspace_appearance")==="system")applyAppearance("system");});
 if($("#appPage:not(.hidden) .app"))enhance(typeof currentView==="string"?currentView:"dashboard");
 })();
