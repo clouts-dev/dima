@@ -4,8 +4,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#08152b",
-  "theme_color": "#08152b",
+  "background_color": "#f5f6f2",
+  "theme_color": "#f5f6f2",
   "description": "Your intelligent learning companion for AI conversations, academic learning, exam preparation, research and productivity.",
   "icons": [
     {
