@@ -35,3 +35,16 @@ Inspect deployed configuration and source before changes. Preserve existing user
 - **DIMA Scholar**: the search API Worker is deployed, but the Scholar frontend Pages project and `scholar.dima.name.ng` DNS/domain attachment are still pending. Do not publish the hostname as live until the frontend is deployed and tested.
 
 These notes describe configured infrastructure, not end-to-end application test results. Re-check Cloudflare and Render before changing routing or declaring a service healthy.
+
+## Authentication and account-workflow audit (2027-01-02)
+
+A source review of the deployed DIMA ONE authentication Worker found the following current behavior and follow-up requirements:
+
+- Passwords are hashed with PBKDF2-SHA-256 (100,000 iterations) and per-user random salts; session and OAuth token values are stored as keyed hashes in DIMA ONE's database.
+- OAuth authorization uses registered client IDs and exact redirect URI matching, short-lived authorization codes, and PKCE S256.
+- Remembered sessions are issued for 30 days; non-remembered sessions are issued for 7 days. These are absolute expiry periods, not inactivity-based idle timeouts.
+- **Email verification is not enabled in the rebuilt DIMA ONE registration flow.** Registration currently activates the account immediately and explicitly tells the user that email verification is unavailable. Do not describe DIMA ONE registration as email-verified.
+- A self-service password-reset flow is not present in the reviewed DIMA ONE Worker. Password recovery should remain a support-assisted process until a secure, expiring, single-use reset workflow is implemented.
+- End-to-end browser tests for registration, login, logout, OAuth callback, token exchange, session expiry and cross-app access are still required. A source review is not a substitute for those tests.
+
+**Recommended next security milestone:** implement verified email delivery and single-use email-verification/password-reset tokens without invalidating existing accounts or sessions; then add automated authentication-flow tests before changing production account behavior.
