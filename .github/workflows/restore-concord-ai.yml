@@ -1,6 +1,9 @@
 name: Restore CONCORD AI project
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/restore-concord-ai.yml'
 permissions:
   contents: write
 jobs:
