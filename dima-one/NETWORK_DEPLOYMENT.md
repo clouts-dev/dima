@@ -1,0 +1,1 @@
+DIMA Network is built as a dedicated Cloudflare Pages project from this directory. Its build command copies network.html to index.html. The production hostname remains unchanged until DNS migration is validated.
