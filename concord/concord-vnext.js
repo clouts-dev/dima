@@ -1,5 +1,5 @@
 (()=>{"use strict";
-const API="https://concord-ai-api.dvoltty.workers.dev/api",token=()=>sessionStorage.getItem("concord_token")||"";
+const API="https://concord-ai-api.dvoltty.workers.dev/api",token=()=>localStorage.getItem("concord_token")||sessionStorage.getItem("concord_token")||"";
 const call=async(path,body={})=>{const r=await fetch(API+path,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token()},body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||"Request failed.");return d};
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const toast=m=>window.toast?window.toast(m):console.info(m);
