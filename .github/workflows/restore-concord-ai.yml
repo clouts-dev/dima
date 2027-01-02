@@ -1,0 +1,40 @@
+name: Restore CONCORD AI project
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out DIMA repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Restore CONCORD AI web project
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://github.com/dvoltty/concord-ai-by-dima/archive/7d06f70d18a6417d2bd7eb020363e0eb22f53634.tar.gz -o /tmp/concord.tar.gz
+          mkdir -p /tmp/concord-source
+          tar -xzf /tmp/concord.tar.gz -C /tmp/concord-source
+          source_dir="$(find /tmp/concord-source -mindepth 1 -maxdepth 1 -type d | head -n 1)"
+          mkdir -p concord
+          rsync -a --delete \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='android-app/' \
+            --exclude='android-native/' \
+            --exclude='ios-app/' \
+            --exclude='docs/' \
+            --exclude='tests/' \
+            "$source_dir/" concord/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add concord/
+          if git diff --cached --quiet; then
+            echo "CONCORD AI source is already up to date."
+          else
+            git commit -m "Restore CONCORD AI project interface and assets"
+            git push
+          fi
