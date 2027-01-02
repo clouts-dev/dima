@@ -10,7 +10,7 @@ This repository contains the DIMA ONE portal and the CONCORD AI application. The
 ## Architecture
 
 - DIMA ONE is the central identity provider for participating DIMA applications.
-- CONCORD AI uses the DIMA ONE OAuth authorization-code flow with PKCE.
+- CONCORD AI uses the DIMA ONE OAuth authorization-code flow with PKCE. The DIMA ONE server stores the remember-me preference with each authorization code and returns a server-issued expiry; clients must not infer persistence from another origin's localStorage.
 - DIMA Scholar is registered as a DIMA ONE OAuth client; its app deployment and hostname connection must be completed before it can be considered production-ready.
 - DIMA Academy currently has its own academy registration and approval workflow. It must not be described as sharing DIMA ONE accounts until that integration is implemented and tested.
 - Each service has its own frontend and backend responsibilities. A working homepage or DNS record does not prove that every feature or integration is operational.
