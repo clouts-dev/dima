@@ -7,24 +7,24 @@
  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
  overflow:hidden;
 }
-#publicPage .topbar{
+.topbar{
  height:76px!important;padding:0 clamp(18px,5vw,76px)!important;
  background:rgba(255,255,255,.96)!important;color:var(--cp-ink)!important;
  border-bottom:1px solid var(--cp-line)!important;box-shadow:0 4px 22px rgba(24,48,32,.035)!important;
  backdrop-filter:blur(18px);
 }
-#publicPage .brand{color:var(--cp-ink)!important;gap:12px}
-#publicPage .brand img{width:39px;height:43px;border-radius:11px;box-shadow:0 3px 12px #172d2014}
-#publicPage .brand small{color:#7b887d!important;letter-spacing:.18em}
-#publicPage .toplinks{display:flex!important;gap:clamp(12px,2.3vw,30px);color:#58645a!important;margin-left:auto}
-#publicPage .toplinks a{font-size:12px;font-weight:650;color:#58645a!important}
-#publicPage .toplinks a:hover{color:var(--cp-accent)!important}
-#publicPage .top-actions{gap:9px}
-#publicPage .btn{border-radius:12px!important;font-weight:750;transition:transform .18s,box-shadow .18s,background .18s}
-#publicPage .btn-orange{background:var(--cp-accent)!important;color:#fff!important;box-shadow:0 8px 20px #167c6828!important}
-#publicPage .btn-orange:hover{background:var(--cp-accent-dark)!important;box-shadow:0 10px 25px #167c6838!important}
-#publicPage .btn-outline{background:#fff!important;color:#34463a!important;border:1px solid #d7e0d7!important}
-#publicPage .btn-outline:hover{background:var(--cp-soft)!important;border-color:#a8cbb9!important}
+.topbar .brand{color:var(--cp-ink)!important;gap:12px}
+.topbar .brand img{width:39px;height:43px;border-radius:11px;box-shadow:0 3px 12px #172d2014}
+.topbar .brand small{color:#7b887d!important;letter-spacing:.18em}
+.topbar .toplinks{display:flex!important;gap:clamp(12px,2.3vw,30px);color:#58645a!important;margin-left:auto}
+.topbar .toplinks a{font-size:12px;font-weight:650;color:#58645a!important}
+.topbar .toplinks a:hover{color:var(--cp-accent)!important}
+.topbar .top-actions{gap:9px}
+.topbar .btn{border-radius:12px!important;font-weight:750;transition:transform .18s,box-shadow .18s,background .18s}
+.topbar .btn-orange{background:var(--cp-accent)!important;color:#fff!important;box-shadow:0 8px 20px #167c6828!important}
+.topbar .btn-orange:hover{background:var(--cp-accent-dark)!important;box-shadow:0 10px 25px #167c6838!important}
+.topbar .btn-outline{background:#fff!important;color:#34463a!important;border:1px solid #d7e0d7!important}
+.topbar .btn-outline:hover{background:var(--cp-soft)!important;border-color:#a8cbb9!important}\n.topbar .btn-apk{background:#e8f3ed!important;color:#145c4d!important;border:1px solid #cfe2d4!important}\n.topbar .btn-apk:hover{background:#dceee2!important}
 #publicPage .hero,#publicPage #home .hero{
  min-height:590px;padding:clamp(70px,8vw,112px) clamp(20px,5vw,72px) 88px!important;
  color:var(--cp-ink)!important;position:relative;isolation:isolate;overflow:hidden;
@@ -102,18 +102,18 @@
 #publicPage .landing-kicker{color:var(--cp-accent)!important}
 #publicPage .landing-step p{overflow-wrap:anywhere}
 @media(max-width:900px){
- #publicPage .toplinks{gap:12px}
+ .topbar .toplinks{gap:12px}
  #publicPage .hero-inner{grid-template-columns:1fr!important}
  #publicPage .hero-art{max-width:620px;aspect-ratio:1.35!important}
  #publicPage .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
  #publicPage .landing-how{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:620px){
- #publicPage .topbar{height:64px!important;padding:0 15px!important}
- #publicPage .brand img{width:33px;height:37px}
- #publicPage .brand{font-size:13px}
- #publicPage .toplinks{display:none!important}
- #publicPage .top-actions .btn{padding:9px 11px;font-size:11px}
+ .topbar{height:64px!important;padding:0 15px!important}
+ .topbar .brand img{width:33px;height:37px}
+ .topbar .brand{font-size:13px}
+ .topbar .toplinks{display:none!important}
+ .topbar .top-actions .btn{padding:9px 11px;font-size:11px}
  #publicPage .hero{min-height:0;padding:64px 19px 55px!important}
  #publicPage .hero h1{font-size:clamp(39px,12vw,55px)!important}
  #publicPage .hero p{font-size:14px!important}
