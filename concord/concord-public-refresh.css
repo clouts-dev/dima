@@ -40,6 +40,11 @@
 #publicPage .hero p{max-width:610px;color:#647168!important;font-size:15px!important;line-height:1.85!important}
 #publicPage .hero-buttons{gap:11px!important;margin-top:28px!important}
 #publicPage .hero-buttons .btn,#publicPage .hero-buttons a{min-height:47px;padding:14px 19px;display:inline-flex;align-items:center;justify-content:center}
+#publicPage .hero-buttons .btn-outline{background:#fff!important;color:#315044!important;border:1px solid #cbd9ce!important;box-shadow:0 5px 16px rgba(31,65,44,.06)}
+#publicPage .hero-buttons .btn-outline:hover{background:#eaf3ec!important;color:#145c4d!important;border-color:#a9c9b2!important}
+#publicPage .hero-buttons .btn-orange{background:var(--cp-accent)!important;color:#fff!important;border:1px solid var(--cp-accent)!important}
+#publicPage .hero-buttons .btn-orange:hover{background:var(--cp-accent-dark)!important;color:#fff!important}
+
 #publicPage .hero-proof{display:flex;gap:16px;flex-wrap:wrap;margin-top:27px;color:#6b796d;font-size:10px}
 #publicPage .hero-proof span{display:flex;align-items:center;gap:7px}
 #publicPage .hero-proof i{width:6px;height:6px;border-radius:50%;background:var(--cp-accent);display:inline-block}
