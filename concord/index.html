@@ -184,6 +184,7 @@ body.concord-app-active #appPage .concord-tools-menu>button small{font-size:10px
 @media(max-width:520px){body.concord-app-active #appPage .concord-tools-toggle{padding:10px;font-size:11px}body.concord-app-active #appPage .concord-tools-menu{left:0}}
 </style>
 
+<link rel="stylesheet" href="./concord-public-refresh.css?v=1">
 </head><body><div id="concordSplash" role="status" aria-label="Loading CONCORD AI"><div class="splash-inner"><img class="splash-logo" src="./app-icon.svg" alt="CONCORD AI logo"><div class="splash-name">CONCORD AI</div><div class="splash-by">BY DIMA</div><p class="splash-tagline">Think Smarter. Learn Faster. Achieve More.</p><div class="splash-track" aria-hidden="true"></div></div></div><script id="concord-splash-script">
 (()=>{const splash=document.getElementById("concordSplash");if(!splash)return;let hidden=false;const hide=()=>{if(hidden)return;hidden=true;splash.classList.add("is-leaving");setTimeout(()=>splash.remove(),650);};window.addEventListener("load",()=>setTimeout(hide,950),{once:true});setTimeout(hide,3200);})();
 </script>
